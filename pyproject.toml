@@ -1,0 +1,16 @@
+[project]
+name = "mimicme"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipywidgets>=8.1.8",
+    "jupyterlab>=4.5.8",
+    "matplotlib>=3.11.0",
+    "nltk>=3.9.4",
+    "pandas>=3.0.3",
+    "seaborn>=0.13.2",
+    "tqdm>=4.68.2",
+    "wordcloud>=1.9.6",
+]
